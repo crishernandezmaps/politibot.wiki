@@ -1,6 +1,6 @@
-Bienvenidos a la ConstituWiki!
+# Bienvenidos a la ConstituWiki!
 
-Constituwiki es simplemente la actual constitución política de Chile puesta en formato Wiki, la cual sirve para ser consultada de forma general, comentada y descargada. 
+**Constituwiki** es simplemente la actual constitución política de Chile puesta en formato Wiki, la cual sirve para ser consultada de forma general, comentada y descargada. 
 
 Esta wiki sirve como soporte a [Constitubot](https://twitter.com/constitubot), la cuenta de Twitter que se ha creado para que cada cierto tiempo publique un nuevo artículo de la constitución.
 
