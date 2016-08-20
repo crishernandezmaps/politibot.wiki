@@ -19,10 +19,12 @@
     las personas a participar con igualdad de oportunidades en la
     vida nacional.
 
-- #### **[Artículo 2o]()** Son emblemas nacionales la bandera nacional, el
+- #### **[Artículo 2o]()** 
+Son emblemas nacionales la bandera nacional, el
     escudo de armas de la República y el himno nacional.
 
--   #### **[Artículo 3o]()** El Estado de Chile es unitario.La administración
+-   #### **[Artículo 3o]()** 
+El Estado de Chile es unitario.La administración
     del Estado será funcional y territorialmente descentralizada, o
     desconcentrada en su caso, de conformidad a la ley.Los órganos del
     Estado promoverán el fortalecimiento de la regionalización del país
