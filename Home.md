@@ -9,3 +9,5 @@ El objetivo de este proyecto personal (sí, nadie lo financia y no pertenence a 
 Creo que Chile necesita un nueva constitución hecha en democracia.
 
 Si deseas saber más, no dudes en contactarme al correo hi@crishernandez.co .-
+
+![](https://pbs.twimg.com/profile_images/760859008441909248/NnfFCRHZ_400x400.jpg)
