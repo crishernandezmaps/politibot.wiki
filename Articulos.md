@@ -1,3 +1,7 @@
+# Constitución Política de Chile
+
+## Capítulo I: BASES DE LA INSTITUCIONALIDAD
+
 - **[Artículo 1°]()** Las personas nacen libres e iguales en dignidad
     y derechos.La familia es el núcleo fundamental de la sociedad. El
     Estado reconoce y ampara a los grupos intermedios a través de los
@@ -37,11 +41,6 @@
     respetar y promover tales derechos, garantizados por esta
     Constitución, así como por los tratados internacionales ratificados
     por Chile y que se encuentren vigentes.
-
-    [Volver al
-    inicio](/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-i/)
-    [Volver al
-    indice](/nacionales/constitucion-politica-de-la-republica-de-chile/)
 
 -   **[Artículo 6o]()** Los órganos del Estado deben someter su acción a
     la Constitución y a las normas dictadas conforme a ella, y
@@ -100,6 +99,8 @@
     considerados siempre comunes y no políticos para todos los efectos
     legales y no procederá respecto de ellos el indulto particular,
     salvo para conmutar la pena de muerte por la de presidio perpetuo.
+
+    ## Capítulo II: NACIONALIDAD Y CIUDADANÍA
 
 -   **[Artículo 10]()** Son chilenos: 1o.- Los nacidos en el territorio
     de Chile, con excepción de los hijos de extranjeros que se
@@ -189,6 +190,8 @@
     señalados procesos.El resguardo del orden público durante los actos
     electorales y plebiscitarios corresponderá a las Fuerzas Armadas y
     Carabineros del modo que indique la ley.
+
+    ## Capítulo III: DE LOS DERECHOS Y DEBERES CONSTITUCIONALES
 
 -   **[Artículo 19]()** La Constitución asegura a todas las
     personas:1o.- El derecho a la vida y a la integridad física y
@@ -662,6 +665,10 @@
     delas organizaciones gremiales y demás grupos intermedios que la
     propia ley señale.
 
+    ## Capítulo IV: GOBIERNO
+
+ ### Presidente de la República
+
 -   **[Artículo 24]()** El gobierno y la administración del Estado
     corresponden al Presidente de la República, quien es el Jefe del
     Estado.Su autoridad se extiende a todo cuanto tiene por objeto la
@@ -878,6 +885,8 @@
     responsables solidaria y personalmente de su reintegro, y culpables
     del delito de malversación de caudales públicos. Ministros de Estado
 
+    ### Ministros de Estado
+
 -   **[Artículo 33]()** Los Ministros de Estado son los colaboradores
     directos e inmediatos del Presidente de laRepública en el gobierno y
     administración del Estado.La ley determinará el número y
@@ -924,7 +933,9 @@
     de juicio o como procurador o agente en gestiones particulares de
     carácter administrativo, ser director de bancos o24.10.1980de alguna
     sociedad anónima y ejercer cargos de similar importancia en estas
-    actividades.Bases generales de la Administración del Estado
+    actividades.
+
+    ### Bases generales de la Administración del Estado
 
 -   **[Artículo 38]()** Una ley orgánica constitucional determinará la
     organización básicade la Administración Pública, garantizará la
@@ -936,7 +947,9 @@
     organismos o de las municipalidades, podrá reclamar ante los
     tribunales que determine la ley, sin perjuicio de la responsabilidad
     que pudiere afectar al funcionario que hubiere causado el
-    daño.Estados de excepción constitucional
+    daño.
+
+    ### Estados de excepción constitucional
 
 -   **[Artículo 39]()** El ejercicio de los derechos y garantías que la
     Constitución asegura a todas las personas sólo puede ser afectado
@@ -1049,11 +1062,14 @@
     derechode propiedad cuando importen privación de alguno de sus
     atributos o facultades esenciales y con ello se cause daño.
 
+    ## Capítulo V: CONGRESO NACIONAL
+
 -   **[Artículo 46]()** El Congreso Nacional se compone de dos ramas: la
     Cámara de Diputados y el Senado. Ambas concurren a la formación de
     las leyes en conformidad a esta Constitución y tienen las demás
-    atribucionesque ella establece.Composición y generación de la Cámara
-    de Diputados y del Senado
+    atribucionesque ella establece.
+
+    ### Composición y generación de la Cámara de Diputados y del Senado
 
 -   **[Artículo 47]()** La Cámara de Diputados está integrada por 120
     miembros elegidos en votación directa por los distritos electorales
@@ -1103,7 +1119,9 @@
     cargo cesará en el que ejercía.El nuevo diputado o senador ejercerá
     sus funciones por el término que faltaba a quien originó la
     vacante.En ningún caso procederán elecciones
-    complementarias.Atribuciones exclusivas de la Cámara de Diputados
+    complementarias.
+
+    ### Atribuciones exclusivas de la Cámara de Diputados
 
 -   **[Artículo 52]()** Son atribuciones exclusivas de la Cámara
     de Diputados:1) Fiscalizar los actos del Gobierno. Para ejercer esta
@@ -1180,7 +1198,9 @@
     quedará suspendido en sus funciones desde el momento en que la
     Cámara declare que ha lugar la acusación. La suspensión cesará si el
     Senado desestimare la acusación o si no se pronunciare dentro de los
-    treinta días siguientes.Atribuciones exclusivas del Senado
+    treinta días siguientes.
+
+    ### Atribuciones exclusivas del Senado
 
 -   **[Artículo 53]()** Son atribuciones exclusivas del Senado:1)
     Conocer de las acusaciones que la Cámara de Diputados entable con
@@ -1230,8 +1250,10 @@
     solicite.El Senado, sus comisiones y sus demás órganos, incluidos
     los comités parlamentarios si los hubiere, no podrán fiscalizar los
     actos del Gobierno ni de las entidades que de él dependan, ni
-    adoptar acuerdos que impliquen fiscalización.Atribuciones exclusivas
-    del Congreso
+    adoptar acuerdos que impliquen fiscalización.
+
+
+  ### Atribuciones exclusivas del Congreso
 
 -   **[Artículo 54]()** Son atribuciones del Congreso:1) Aprobar o
     desechar los tratados internacionales que le presentare el
@@ -1284,8 +1306,9 @@
     aplicable lo dispuesto en los incisos segundo y siguientes del
     artículo 64, y2) Pronunciarse, cuando corresponda, respecto de los
     estados de excepción constitucional, en la forma
-    prescrita por el inciso segundo delartículo 40. Funcionamiento
-    del Congreso
+    prescrita por el inciso segundo delartículo 40.
+
+    ### Funcionamiento del Congreso
 
 -   **[Artículo 55]()** El Congreso Nacional se instalará e iniciará su
     período de sesiones en la forma que determine su ley orgánica
@@ -1302,9 +1325,9 @@
     entrar en sesión ni adoptar acuerdos sin la concurrencia de la
     tercera parte de sus miembrosen ejercicio.Cada una de las Cámaras
     establecerá en su propio reglamento la clausura del debate por
-    simple mayoría.Normas comunes para los diputados y senadores
+    simple mayoría.
 
-
+    ### Normas comunes para los diputados y senadores
 
 -   **[Artículo 57]()** No pueden ser candidatos a diputados ni
     a senadores:1) Los Ministros de Estado;2) Los intendentes, los
@@ -1423,7 +1446,9 @@
 -   **[Artículo 62]()** Los diputados y senadores percibirán como única
     renta una dieta equivalente a la remuneración de un Ministro de
     Estado incluidas todas las asignaciones que a éstos
-    correspondan.Materias de Ley
+    correspondan.
+
+    ### Materias de Ley    
 
 -   **[Artículo 63]()** Sólo son materias de ley:24.10.19801) Las que en
     virtud de la Constitución deben ser objeto de leyes
@@ -1504,7 +1529,9 @@
     de ley, debiendo rechazarlos cuando ellos excedan o contravengan la
     autorización referida.Los decretos con fuerza de ley estarán
     sometidos en cuanto a su publicación, vigencia y efectos, a las
-    mismas normas que rigen para la ley.Formación de la ley
+    mismas normas que rigen para la ley.
+
+    ### Formación de la ley
 
 -   **[Artículo 65]()** Las leyes pueden tener origen en la Cámara de
     Diputados o en el Senado, por mensaje que dirija el Presidente de la
@@ -1662,8 +1689,7 @@
     ley y se devolverá al Presidente para su promulgación.Si las dos
     Cámaras desecharen todas o algunas de las observaciones e
     insistieren por los dos tercios de sus miembros presentes en la
-    totalidad o parte del proyecto aprobado por ellas, se devolverá al
-    Presidente para su promulgación.
+    totalidad o parte del proyecto aprobado por ellas, se devolverá al Presidente para su promulgación.
 
 
 
@@ -1686,7 +1712,7 @@
     dentro de los cinco días hábiles siguientes a la fecha en que quede
     totalmente tramitado el decreto promulgatorio.
 
-
+## Capítulo VI: PODER JUDICIAL
 
 -   **[Artículo 76]()** La facultad de conocer de las causas civiles y
     criminales, de resolverlas y de hacer ejecutar lo juzgado, pertenece
@@ -1832,6 +1858,8 @@
     sólo podrán invalidar resoluciones jurisdiccionales en los casos y
     forma que establezca la ley orgánica constitucional respectiva.
 
+    ## Capítulo VII: MINISTERIO PÚBLICO
+
 -   **[Artículo 83]()** Un organismo autónomo, jerarquizado, con el
     nombre de Ministerio Público, dirigirá en forma exclusiva la
     investigación de los hechos constitutivos de delito, los que
@@ -1945,7 +1973,7 @@
     directiva, correccional y económica del Ministerio Público,en
     conformidad a la ley orgánica constitucional respectiva.
 
-
+## Capítulo VIII: TRIBUNAL CONSTITUCIONAL
 
 -   **[Artículo 92]()** Habrá un Tribunal Constitucional integrado por
     diez miembros, designados de la siguiente forma:a) Tres designados
@@ -2157,7 +2185,7 @@
     supremo o auto acordado, en su caso, se publicarán en el Diario
     Oficial dentro de los tres días siguientes a su dictación.
 
-
+## Capítulo IX: JUSTICIA ELECTORAL
 
 -   **[Artículo 95]()** Un tribunal especial, que se denominará Tribunal
     Calificador de Elecciones, conocerá del escrutinio general y de la
@@ -2210,6 +2238,8 @@
     y funcionamiento de estos tribunales, cuyas plantas, remuneracionesy
     estatuto del personal serán establecidos por ley.
 
+    ## Capítulo X: CONTRALORÍA GENERAL DE LA REPÚBLICA
+
 -   **[Artículo 98]()** Un organismo autónomo con el nombre de
     Contraloría General de la República ejercerá el control de la
     legalidadde los actos de la Administración, fiscalizará el ingreso y
@@ -2261,6 +2291,7 @@
     considerando, además, el orden cronológico establecido en ella y
     previa refrendación presupuestaria del documento que ordene el pago.
 
+## Capítulo XI: FUERZAS ARMADAS, DE ORDEN Y SEGURIDAD PÚBLICA
 
 -   **[Artículo 101]()** Las Fuerzas Armadas dependientes del Ministerio
     encargado de la Defensa Nacional están constituidas única y
@@ -2307,6 +2338,7 @@
     ingreso, los nombramientos, ascensos y retiros en Investigaciones se
     efectuarán en conformidad a su ley orgánica.
 
+## Capítulo XII: CONSEJO DE SEGURIDAD NACIONAL
 
 -   **[Artículo 106]()** Habrá un Consejo de Seguridad Nacional
     encargado de asesorar al Presidente de la República en las materias
@@ -2335,6 +2367,8 @@
     concernientes a su organización, funcionamiento y publicidad
     de susdebates.
 
+## Capítulo XIII: BANCO CENTRAL
+
 -   **[Artículo 108]()** Existirá un organismo autónomo, con patrimonio
     propio, de carácter técnico, denominado Banco Central, cuya
     composición, organización, funcionesy atribuciones determinará una
@@ -2354,10 +2388,14 @@
     relación a personas, instituciones o entidades que realicen
     operaciones de la misma naturaleza.
 
+## Capítulo XIV: GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO
+
 -   **[Artículo 110]()** Para el gobierno y administración interior del
     Estado, el territorio de la República se divide en regiones y éstas
     en provincias. Para los efectos de la administración local, las
     provincias se dividirán en comunas.
+
+### Gobierno y Administración Regional
 
 -   **[Artículo 111]()** El gobierno de cada región reside en un
     intendente que será de la exclusiva confianza del Presidente de
@@ -2415,10 +2453,6 @@
     estimen conveniente, asistir a las sesiones del consejo regional y
     tomar parte en sus debates, sin derecho a voto.
 
-    [Volver al
-    inicio](/nacionales/constitucion-politica-de-la-republica-de-chile/capitulo-xiv/)
-    [Volver al
-    indice](/nacionales/constitucion-politica-de-la-republica-de-chile/)
 
 -   **[Artículo 114]()** La ley orgánica constitucional respectiva
     determinará la forma y el modo en que el
@@ -2462,7 +2496,9 @@
     constituyan se regularán por las normas comunes aplicables a los
     particulares.Lo dispuesto en el inciso anterior se entenderá sin
     perjuicio de lo establecido en el número 21o del artículo
-    19.Gobierno y Administración Provincial
+    19.
+
+### Gobierno y Administración Provincial
 
 
 -   **[Artículo 116]()** En cada provincia existirá una gobernación que
@@ -2478,7 +2514,9 @@
 
 -   **[Artículo 117]()** Los gobernadores, en los casos y forma que
     determine la ley, podrán designar delegados para el ejercicio de sus
-    facultades en una omás localidades. Administración Comunal
+    facultades en una omás localidades.
+
+### Administración Comunal
 
 
 -   **[Artículo 118]()** La administración local de cada comuna o
@@ -2565,7 +2603,9 @@
     un mecanismo de redistribución solidaria de los ingresos propios
     entre las municipalidades del país con la denominación de fondo
     común municipal. Las normas de distribuciónde este fondo serán
-    materia de ley.Disposiciones Generales
+    materia de ley.
+
+### Disposiciones Generales
 
 -   **[Artículo 123]()** La ley establecerá fórmulas de coordinación
     para la administración de todos o algunos de los municipios, con
@@ -2608,13 +2648,17 @@
     autoridades nacionales, regionales, provinciales y
     comunales.Asimismo, establecerá el modo de dirimir las discrepancias
     que se produzcan entre el intendente y el consejo regional, así como
-    entre el alcalde y el concejo.Disposiciones Especiales
+    entre el alcalde y el concejo.
 
--   **[Artículo 126]()** Son territorios especiales los correspondientes
+### Disposiciones Especiales
+
+-   **[Artículo 126 bis]()** Son territorios especiales los correspondientes
     a Isla de Pascua y al Archipiélago Juan Fernández. El Gobierno y
     Administración de estos territorios se regirá por los estatutos
     especiales que establezcan las leyes orgánicas
     constitucionales respectivas.
+
+## Capítulo XV: REFORMA DE LA CONSTITUCIÓN
 
 -   **[Artículo 127]()** Los proyectos de reforma de la Constitución
     podrán ser iniciados por mensaje del Presidente de la República o
