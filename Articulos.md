@@ -2,7 +2,7 @@
 
 ## Capítulo I: BASES DE LA INSTITUCIONALIDAD
 
-- **[Artículo 1°]()** Las personas nacen libres e iguales en dignidad
+- #### **[Artículo 1°]()** Las personas nacen libres e iguales en dignidad
     y derechos.La familia es el núcleo fundamental de la sociedad. El
     Estado reconoce y ampara a los grupos intermedios a través de los
     cuales se organiza y estructura la sociedad y les garantiza la
@@ -19,19 +19,19 @@
     las personas a participar con igualdad de oportunidades en la
     vida nacional.
 
-- **[Artículo 2o]()** Son emblemas nacionales la bandera nacional, el
+- #### **[Artículo 2o]()** Son emblemas nacionales la bandera nacional, el
     escudo de armas de la República y el himno nacional.
 
--   **[Artículo 3o]()** El Estado de Chile es unitario.La administración
+-   #### **[Artículo 3o]()** El Estado de Chile es unitario.La administración
     del Estado será funcional y territorialmente descentralizada, o
     desconcentrada en su caso, de conformidad a la ley.Los órganos del
     Estado promoverán el fortalecimiento de la regionalización del país
     y el desarrollo equitativo y solidario entre las regiones,
     provincias y comunas del territorio nacional.
 
--   **[Artículo 4°]()** Chile es una república democrática.
+-   #### **[Artículo 4°]()** Chile es una república democrática.
 
--   **[Artículo 5o]()** La soberanía reside esencialmente en la Nación.
+-   #### **[Artículo 5o]()** La soberanía reside esencialmente en la Nación.
     Su ejercicio se realiza por el pueblo a través del plebiscitoy de
     elecciones periódicas y, también, por las autoridades que esta
     Constitución establece. Ningún sector del pueblo ni individuo
@@ -42,7 +42,7 @@
     Constitución, así como por los tratados internacionales ratificados
     por Chile y que se encuentren vigentes.
 
--   **[Artículo 6o]()** Los órganos del Estado deben someter su acción a
+-   #### **[Artículo 6o]()** Los órganos del Estado deben someter su acción a
     la Constitución y a las normas dictadas conforme a ella, y
     garantizar el orden institucional de la República.Los preceptos de
     esta Constitución obligan tanto a los titulares o integrantes de
@@ -50,7 +50,7 @@
     de esta norma generará las responsabilidades y sanciones que
     determine la ley.
 
--   **[Artículo 7o]()** Los órganos del Estado actúan válidamente previa
+-   #### **[Artículo 7o]()** Los órganos del Estado actúan válidamente previa
     investidura regularde sus integrantes, dentro de su competencia y en
     la forma que prescriba la ley.Ninguna magistratura, ninguna persona
     ni grupo de personas pueden atribuirse, ni auna pretexto de
@@ -59,7 +59,7 @@
     o las leyes.Todo acto en contravención a este artículo es nulo y
     originará las responsabilidades y sanciones que la ley señale.
 
--   **[Artículo 8o]()** El ejercicio de las funciones públicas obliga a
+-   #### **[Artículo 8o]()** El ejercicio de las funciones públicas obliga a
     sus titulares a dar estricto cumplimiento al principio de probidad
     en todas sus actuaciones.Son públicos los actos y resoluciones de
     los órganos del Estado, así como sus fundamentos y los
@@ -80,7 +80,7 @@
     y, en situaciones calificadas, disponer la enajenación de todo o
     parte de esos bienes.
 
--   **[Artículo 9o]()** El terrorismo, en cualquiera de sus formas, es
+-   #### **[Artículo 9o]()** El terrorismo, en cualquiera de sus formas, es
     por esencia contrario a los derechos humanos.Una ley de quórum
     calificado determinará las conductas terroristas y su penalidad. Los
     responsables de estos delitos quedarán inhabilitados por el plazo de
@@ -102,7 +102,7 @@
 
     ## Capítulo II: NACIONALIDAD Y CIUDADANÍA
 
--   **[Artículo 10]()** Son chilenos: 1o.- Los nacidos en el territorio
+-   #### **[Artículo 10]()** Son chilenos: 1o.- Los nacidos en el territorio
     de Chile, con excepción de los hijos de extranjeros que se
     encuentren en Chile en servicio de su Gobierno, y de los hijos de
     extranjeros transeúntes, todos los que, sin embargo, podrán optar
@@ -117,7 +117,7 @@
     chilena; de otorgamiento, negativa y cancelación de las cartas de
     nacionalización, y la formación de un registro de todos estos actos.
 
--   **[Artículo 11]()** La nacionalidad chilena se pierde:1o.- Por
+-   #### **[Artículo 11]()** La nacionalidad chilena se pierde:1o.- Por
     renuncia voluntaria manifestada ante autoridad chilena competente.
     Esta ; renuncia sólo producirá efectos si la persona, previamente,
     se ha nacionalizado en país extranjero;2o.- Por decreto supremo, en
@@ -128,13 +128,13 @@
     chilena por cualquiera de las causales establecidas en este
     artículo, sólo podrán ser rehabilitados por ley.
 
--   **[Artículo 12]()** La persona por acto o resolución de autoridad
+-   #### **[Artículo 12]()** La persona por acto o resolución de autoridad
     administrativa que la prive de su nacionalidad chilena o se la
     desconozca, podrá recurrir, por sí opor cualquiera a su nombre,
     dentro del plazo de treinta días, ante la Corte Suprema, la que
     conocerá como jurado y en tribunal pleno. La interposición del recurso suspenderá los efectos del acto o resolución recurridos.
 
--   **[Artículo 13]()** Son ciudadanos los chilenos que hayan cumplido
+-   #### **[Artículo 13]()** Son ciudadanos los chilenos que hayan cumplido
     dieciocho años de edad y que no hayan sido condenados a
     pena aflictiva. La calidad de ciudadano otorga los derechos de
     sufragio, de optar a cargos de elección popular y los demás que la
@@ -143,7 +143,7 @@
     derechos que les confiere la ciudadanía estará sujeto a que hubieren
     estado avecindados en Chile por más de un año.
 
--   **[Artículo 14]()** Los extranjeros avecindados en Chile por más de
+-   #### **[Artículo 14]()** Los extranjeros avecindados en Chile por más de
     cinco años, y que cumplan con los requisitos señalados en el inciso
     primero del artículo 13, podrán ejercer el derecho de sufragio en
     los casos y formas que determine la ley.Los nacionalizados en
@@ -151,13 +151,13 @@
     públicos de elección popular sólo después de cinco años de estar en
     posesión de sus cartas de nacionalización.
 
--   **[Artículo 15]()** En las votaciones populares, el sufragio será
+-   #### **[Artículo 15]()** En las votaciones populares, el sufragio será
     personal, igualitario y secreto. Para los ciudadanos será, además,
     obligatorio.Sólo podrá convocarse a votación popular para las
     elecciones y plebiscitos expresamente previstos en
     esta Constitución.
 
--   **[Artículo 16]()** El derecho de sufragio se suspende:1o.- Por
+-   #### **[Artículo 16]()** El derecho de sufragio se suspende:1o.- Por
     interdicción en caso de demencia;2o.- Por hallarse la persona
     acusada por delito que merezca pena aflictiva o por delito que la
     ley califique como conducta terrorista, y3o.- Por haber sido
@@ -169,7 +169,7 @@
     legal,sin perjuicio de lo dispuesto en el inciso séptimo del número
     15o del artículo 19.
 
--   **[Artículo 17]()** La calidad de ciudadano se pierde:1o.- Por
+-   #### **[Artículo 17]()** La calidad de ciudadano se pierde:1o.- Por
     pérdida de la nacionalidad chilena;2o.- Por condena a pena
     aflictiva, y3o.- Por condena por delitos que la ley califique como
     conducta terrorista y los relativos al tráfico de estupefacientes y
@@ -180,7 +180,7 @@
     previstas en el número 3o podrán solicitar su rehabilitación al
     Senado una vez cumplida la condena.
 
--   **[Artículo 18]()** Habrá un sistema electoral público. Una ley
+-   #### **[Artículo 18]()** Habrá un sistema electoral público. Una ley
     orgánica constitucional de terminará su organización y
     funcionamiento, regulará la forma enque se realizarán los procesos
     electorales y plebiscitarios, en todo lo no previsto por esta
@@ -193,7 +193,7 @@
 
     ## Capítulo III: DE LOS DERECHOS Y DEBERES CONSTITUCIONALES
 
--   **[Artículo 19]()** La Constitución asegura a todas las
+-   #### **[Artículo 19]()** La Constitución asegura a todas las
     personas:1o.- El derecho a la vida y a la integridad física y
     psíquica de la persona.La ley protege la vida del que está
     por nacer. La pena de muerte sólo podrá establecerse por delito
@@ -602,7 +602,7 @@
     su esencia, ni imponer condiciones, tributos o requisitos que
     impidan su libre ejercicio.
 
--   **[Artículo 20]()** El que por causa de actos u omisiones
+-   #### **[Artículo 20]()** El que por causa de actos u omisiones
     arbitrarios o ilegales sufra privación, perturbación o amenazaen el
     legítimo ejercicio de los derechos y garantías establecidosen el
     artículo 19, números 1o, 2o, 3o inciso cuarto, 4o, 5o, 6o, 9o inciso
@@ -620,7 +620,7 @@
     acto u omisión ilegal imputable a una autoridad o
     persona determinada.
 
--   **[Artículo 21]()** Todo individuo que se hallare arrestado,
+-   #### **[Artículo 21]()** Todo individuo que se hallare arrestado,
     detenido o preso con infracción de lo dispuesto en la Constitución o
     en las leyes, podrá ocurrir por sí, o por cualquiera a su nombre, a
     la magistratura que señale la ley, a fin de que ésta ordene se
@@ -642,7 +642,7 @@
     estime conducentes para restablecer el imperio del derecho y
     asegurar la debida proteccióndel afectado.
 
--   **[Artículo 22]()** Todo habitante de la República debe respeto a
+-   #### **[Artículo 22]()** Todo habitante de la República debe respeto a
     Chile y a sus emblemas nacionales.Los chilenos tienen el deber
     fundamental de honrar a la patria, de defender su soberanía y de
     contribuir a preservar la seguridad nacional y los valores
@@ -652,7 +652,7 @@
     armas deberán hallarse inscritos en los Registros Militares, si no
     están legalmente exceptuados.
 
--   **[Artículo 23]()** Los grupos intermedios de la comunidad y sus
+-   #### **[Artículo 23]()** Los grupos intermedios de la comunidad y sus
     dirigentes que haganmal uso de la autonomía que la Constitución les
     reconoce, interviniendo indebidamente en actividades ajenas a sus
     fines específicos, serán sancionados en conformidad a la ley. Son
@@ -669,7 +669,7 @@
 
  ### Presidente de la República
 
--   **[Artículo 24]()** El gobierno y la administración del Estado
+-   #### **[Artículo 24]()** El gobierno y la administración del Estado
     corresponden al Presidente de la República, quien es el Jefe del
     Estado.Su autoridad se extiende a todo cuanto tiene por objeto la
     conservación del orden público enel interior y la seguridad externa
@@ -678,7 +678,7 @@
     del estado administrativo y político de la Nación ante el
     Congreso Pleno.
 
--   **[Artículo 25]()** Para serelegido Presidente de la República se
+-   #### **[Artículo 25]()** Para serelegido Presidente de la República se
     requiere tener la nacionalidad chilena de acuerdo alo dispuesto en
     los números 1o ó 2o del artículo 10; tener cumplidos treinta y cinco
     años de edad y poseer las demás calidades necesarias para ser
@@ -692,7 +692,7 @@
     decisiónde ausentarse del territorio y los motivos que
     la justifican.
 
--   **[Artículo 26]()** El Presidente de la República será elegido en
+-   #### **[Artículo 26]()** El Presidente de la República será elegido en
     votación directa y por mayoría absoluta de los sufragios válidamente
     emitidos.La elección se efectuará conjuntamente con la de
     parlamentarios, en la forma que determine la ley
@@ -722,7 +722,7 @@
     anterior, se aplicará, en lo pertinente, la norma contenida en el
     inciso primero del artículo 28.
 
--   **[Artículo 27]()** El proceso de calificación de la elección
+-   #### **[Artículo 27]()** El proceso de calificación de la elección
     presidencial deberá quedar concluido dentro de los quince días
     siguientes a la primera o segunda votación, según corresponda.El
     Tribunal Calificador de Elecciones comunicará de inmediato al
@@ -738,7 +738,7 @@
     de la Nación, guardary hacer guardar la Constitución y las leyes, y
     de inmediato asumirá sus funciones.
 
--   **[Artículo 28]()** Si el Presidente electo se hallare impedido para
+-   #### **[Artículo 28]()** Si el Presidente electo se hallare impedido para
     tomar posesión del cargo, asumirá, mientras tanto, con el título de
     Vicepresidente de la República, el Presidente del Senado; a falta de
     éste, el Presidentede la Cámara de Diputados, y a falta de éste, el
@@ -755,7 +755,7 @@
     cargo al electo que no pudo asumir y cuyo impedimento hubiere
     motivado la nueva elección.así sus
 
--   **[Artículo 29]()** Si por impedimento temporal, sea por enfermedad,
+-   #### **[Artículo 29]()** Si por impedimento temporal, sea por enfermedad,
     ausencia del territorio u otro grave motivo, el Presidente de la
     República no pudiere ejercer su cargo, le subrogará,con el título de
     Vicepresidente de la República, el Ministro titular a quien
@@ -785,7 +785,7 @@
     a quien se reemplace y no podrá postular como candidato a la
     elección presidencial siguiente.
 
--   **[Artículo 30]()** El Presidente cesará en su cargo el mismo día en
+-   #### **[Artículo 30]()** El Presidente cesará en su cargo el mismo día en
     que se complete su períodoy le sucederá el recientemente elegido.El
     que haya desempeñado este cargo por el período completo, asumirá,
     inmediatamente y de pleno derecho, la dignidad oficial de Ex Presidente de la República.En virtud
@@ -801,12 +801,12 @@
     comisiones de igual carácter de la enseñanza superior, media
     y especial.
 
--   **[Artículo 31]()** El Presidente designado por el Congreso Pleno o,
+-   #### **[Artículo 31]()** El Presidente designado por el Congreso Pleno o,
     en su caso, el Vicepresidente dela República tendrá todas las
     atribuciones que esta Constitución confiere al Presidente de
     la República.
 
--   **[Artículo 32]()** Son atribuciones especiales del Presidente de la
+-   #### **[Artículo 32]()** Son atribuciones especiales del Presidente de la
     República:1o.- Concurrir a la formación de las leyes con arreglo a
     la Constitución, sancionarlas y promulgarlas;2o.- Pedir, indicando
     los motivos, que se cite a sesión a cualquiera de las ramas del
@@ -887,7 +887,7 @@
 
     ### Ministros de Estado
 
--   **[Artículo 33]()** Los Ministros de Estado son los colaboradores
+-   #### **[Artículo 33]()** Los Ministros de Estado son los colaboradores
     directos e inmediatos del Presidente de laRepública en el gobierno y
     administración del Estado.La ley determinará el número y
     organización de los Ministerios, como también el orden de
@@ -896,24 +896,24 @@
     que corresponde a los Secretarios de Estado y las relaciones del
     Gobierno con el Congreso Nacional.
 
--   **[Artículo 34]()** Para ser nombrado Ministro se requiere ser
+-   #### **[Artículo 34]()** Para ser nombrado Ministro se requiere ser
     chileno, tener cumplidos veintiún años de edad y reunir los
     requisitos generales para el ingreso a la AdministraciónPública.En
     los casos de ausencia, impedimento o renuncia de un Ministro, o
     cuando por otra causase produzca la vacancia del cargo, será
     reemplazado en la forma que establezca la ley.
 
--   **[Artículo 35]()** Los reglamentos y decretos del Presidente de la
+-   #### **[Artículo 35]()** Los reglamentos y decretos del Presidente de la
     República deberán firmarse por el Ministro respectivo y no serán
     obedecidos sin este esencial requisito.Los decretos e instrucciones
     podrán expedirse con la sola firma del Ministro respectivo, por
     orden del Presidente de la República, en conformidad a las normas
     que al efecto establezca la ley.
 
--   **[Artículo 36]()** Los Ministrosserán responsables individualmente
+-   #### **[Artículo 36]()** Los Ministrosserán responsables individualmente
     de los actos que firmaren y solidariamente de los que suscribieren o acordaren con los otros Ministros.
 
--   **[Artículo 37]()** Los Ministros podrán, cuando lo estimaren
+-   #### **[Artículo 37]()** Los Ministros podrán, cuando lo estimaren
     conveniente, asistir a las sesiones de la Cámara de Diputados o del
     Senado, y tomar parte en sus debates, con preferencia para hacer uso
     de la palabra, pero sin derecho a voto. Durante la votación podrán,
@@ -937,7 +937,7 @@
 
     ### Bases generales de la Administración del Estado
 
--   **[Artículo 38]()** Una ley orgánica constitucional determinará la
+-   #### **[Artículo 38]()** Una ley orgánica constitucional determinará la
     organización básicade la Administración Pública, garantizará la
     carrera funcionaria y los principios de carácter técnico y
     profesional en que deba fundarse, y asegurará tanto la igualdad de
@@ -951,14 +951,14 @@
 
     ### Estados de excepción constitucional
 
--   **[Artículo 39]()** El ejercicio de los derechos y garantías que la
+-   #### **[Artículo 39]()** El ejercicio de los derechos y garantías que la
     Constitución asegura a todas las personas sólo puede ser afectado
     bajo las siguientes situaciones de excepción: guerra externa o
     interna, conmoción interior, emergencia y calamidad pública, cuando
     afecten gravemente el normal desenvolvimiento de las instituciones
     del Estado.
 
--   **[Artículo 40]()** El estado de asamblea, en caso de guerra
+-   #### **[Artículo 40]()** El estado de asamblea, en caso de guerra
     exterior, y el estado desitio, en caso de guerra N° interna o grave
     conmoción interior, lo declarará el Presidente de la República, con
     acuerdo del Congreso Nacional. La declaración deberá determinar las
@@ -983,7 +983,7 @@
     exterior, salvo que el Presidente de la República disponga su
     suspensión con anterioridad.
 
--   **[Artículo 41]()** El estado de catástrofe, en caso de1° 20 D.O.
+-   #### **[Artículo 41]()** El estado de catástrofe, en caso de1° 20 D.O.
     26.08.2005calamidad pública, lo declarará el Presidente de la
     República, determinando la zona afectada por la misma.El Presidente
     de la República estará obligado a informar al Congreso Nacional de
@@ -1000,7 +1000,7 @@
     asumirá la dirección y supervigilancia de su jurisdicción con las
     atribuciones y deberes que la ley señale.
 
--   **[Artículo 42]()** El estado de emergencia, en caso de grave
+-   #### **[Artículo 42]()** El estado de emergencia, en caso de grave
     alteración del orden públicoo de grave daño para la seguridad de la
     Nación, lo declarará el Presidente de la República, determinando las
     zonas afectadas por dichas circunstancias. Elestado de emergencia no
@@ -1017,7 +1017,7 @@
     informar al Congreso Nacional de las medidas adoptadas en virtud del
     estado de emergencia.
 
--   **[Artículo 43]()** Por la declaración del estado de asamblea, el
+-   #### **[Artículo 43]()** Por la declaración del estado de asamblea, el
     Presidente de la República queda facultado para suspender o
     restringirla libertad personal, el derecho de reunión y la libertad
     de trabajo. Podrá, también, restringir el ejercicio del derecho de
@@ -1039,7 +1039,7 @@
     de emergencia, el Presidente de la República podrá restringir las
     libertades de locomoción y de reunión.
 
--   **[Artículo 44]()** Una ley orgánica constitucional regulará los
+-   #### **[Artículo 44]()** Una ley orgánica constitucional regulará los
     estados de excepción, así como su declaración y la aplicación de las
     medidas legales y administrativas que procediera adoptar
     bajo aquéllos. Dicha ley contemplará lo estrictamente necesario para
@@ -1050,7 +1050,7 @@
     excepción no podrán, bajo ninguna circunstancia, prolongarse más
     allá de la vigencia de los mismos.
 
--   **[Artículo 45]()** Los tribunales de justicia no podrán calificar
+-   #### **[Artículo 45]()** Los tribunales de justicia no podrán calificar
     los fundamentos ni las circunstancias de hecho invocados por la
     autoridad para decretar los estados de excepción, sin perjuicio de
     lo dispuesto en el artículo 39. No obstante, respecto de las medidas
@@ -1064,26 +1064,26 @@
 
     ## Capítulo V: CONGRESO NACIONAL
 
--   **[Artículo 46]()** El Congreso Nacional se compone de dos ramas: la
+-   #### **[Artículo 46]()** El Congreso Nacional se compone de dos ramas: la
     Cámara de Diputados y el Senado. Ambas concurren a la formación de
     las leyes en conformidad a esta Constitución y tienen las demás
     atribucionesque ella establece.
 
     ### Composición y generación de la Cámara de Diputados y del Senado
 
--   **[Artículo 47]()** La Cámara de Diputados está integrada por 120
+-   #### **[Artículo 47]()** La Cámara de Diputados está integrada por 120
     miembros elegidos en votación directa por los distritos electorales
     que establezca la ley orgánica constitucional respectiva.La Cámara
     de Diputados se renovará en su totalidad cada cuatro años.
 
--   **[Artículo 48]()** Para ser elegido diputado se requiere ser
+-   #### **[Artículo 48]()** Para ser elegido diputado se requiere ser
     ciudadano con derecho a sufragio, tener cumplidos veintiún años de
     edad, haber cursado la enseñanza media o equivalente, y tener
     residenciaen la región a que pertenezca el distrito electoral
     correspondiente durante un plazo noinferior a dos años, contado
     hacia atrás desde el día de la elección.
 
--   **[Artículo 49]()** El Senado se compone de miembros elegidos en
+-   #### **[Artículo 49]()** El Senado se compone de miembros elegidos en
     votación directa por circunscripciones senatoriales, en
     consideración a las regiones del país, cada una de las cuales
     constituirá, a lo menos, una circunscripción.La ley orgánica
@@ -1093,12 +1093,12 @@
     alternadamente cada cuatro años, en la forma que determine la ley
     orgánica constitucional respectiva.
 
--   **[Artículo 50]()** Para ser elegido senador se requiere ser
+-   #### **[Artículo 50]()** Para ser elegido senador se requiere ser
     ciudadano con derecho a sufragio, haber cursado la enseñanza media o
     equivalente y tener cumplidostreinta y cinco años de edad el día de
     la elección.
 
--   **[Artículo 51]()** Se entenderá que los diputados tienen, por el
+-   #### **[Artículo 51]()** Se entenderá que los diputados tienen, por el
     solo ministerio de la ley, su residencia en la región
     correspondiente, mientras se encuentrenen ejercicio de su cargo.Las
     elecciones de diputados y de senadores se efectuarán conjuntamente.
@@ -1123,7 +1123,7 @@
 
     ### Atribuciones exclusivas de la Cámara de Diputados
 
--   **[Artículo 52]()** Son atribuciones exclusivas de la Cámara
+-   #### **[Artículo 52]()** Son atribuciones exclusivas de la Cámara
     de Diputados:1) Fiscalizar los actos del Gobierno. Para ejercer esta
     atribución la Cámara puede:único No28 D.O. 17.08.1989 LEY N°
     20.050 Art. 1° N° 23 letra c) D.O. 26.08.2005a) Adoptar acuerdos o
@@ -1202,7 +1202,7 @@
 
     ### Atribuciones exclusivas del Senado
 
--   **[Artículo 53]()** Son atribuciones exclusivas del Senado:1)
+-   #### **[Artículo 53]()** Son atribuciones exclusivas del Senado:1)
     Conocer de las acusaciones que la Cámara de Diputados entable con
     arreglo al artículo anterior.El Senado resolverá como jurado y se
     limitará a declarar si el acusado es o no culpable del delito,
@@ -1255,7 +1255,7 @@
 
   ### Atribuciones exclusivas del Congreso
 
--   **[Artículo 54]()** Son atribuciones del Congreso:1) Aprobar o
+-   #### **[Artículo 54]()** Son atribuciones del Congreso:1) Aprobar o
     desechar los tratados internacionales que le presentare el
     Presidente de la República antes de su ratificación. La aprobación
     de un tratado requerirá, en cada Cámara, de los quórum que
@@ -1310,7 +1310,7 @@
 
     ### Funcionamiento del Congreso
 
--   **[Artículo 55]()** El Congreso Nacional se instalará e iniciará su
+-   #### **[Artículo 55]()** El Congreso Nacional se instalará e iniciará su
     período de sesiones en la forma que determine su ley orgánica
     constitucional.En todo caso, se entenderá siempre convocado de pleno
     derecho para conocer de la declaración de estados de excepción
@@ -1321,7 +1321,7 @@
     interna de la ley.
 
 
--   **[Artículo 56]()** La Cámara de Diputados y el Senado no podrán
+-   #### **[Artículo 56]()** La Cámara de Diputados y el Senado no podrán
     entrar en sesión ni adoptar acuerdos sin la concurrencia de la
     tercera parte de sus miembrosen ejercicio.Cada una de las Cámaras
     establecerá en su propio reglamento la clausura del debate por
@@ -1329,7 +1329,7 @@
 
     ### Normas comunes para los diputados y senadores
 
--   **[Artículo 57]()** No pueden ser candidatos a diputados ni
+-   #### **[Artículo 57]()** No pueden ser candidatos a diputados ni
     a senadores:1) Los Ministros de Estado;2) Los intendentes, los
     gobernadores, los alcaldes, los consejeros regionales, los
     concejales y los subsecretarios; 3) Los miembros delConsejo del
@@ -1358,7 +1358,7 @@
     designados para cargos análogos a los que desempeñaron hasta un año
     despuésdel acto electoral.
 
--   **[Artículo 58]()** Los cargos de diputados y senadores son
+-   #### **[Artículo 58]()** Los cargos de diputados y senadores son
     incompatibles entre sí y con todo empleo o comisión retribuidos con
     fondos del Fisco, de las municipalidades, de las entidades fiscales
     autónomas, semifiscales o de las empresas del Estado o en las que el
@@ -1374,7 +1374,7 @@
     Calificador de Elecciones, el diputado o senador cesará en el otro
     cargo, empleo o comisión incompatible que desempeñe.
 
--   **[Artículo 59]()** Ningún diputado o senador, desde el momento de
+-   #### **[Artículo 59]()** Ningún diputado o senador, desde el momento de
     su proclamación por el Tribunal Calificador de Elecciones puede ser
     nombrado para un empleo, función o comisión de los referidos en el
     artículo anterior.Esta disposición no rige en caso de
@@ -1383,7 +1383,7 @@
     cargos conferidos en estado de guerra son compatibles con las
     funciones de diputado o senador.
 
--   **[Artículo 60]()** Cesará en el cargo el diputado o senador que se
+-   #### **[Artículo 60]()** Cesará en el cargo el diputado o senador que se
     ausentare del país por más de treinta días sin permiso de la Cámara
     a que pertenezcao, en receso de ella, de su Presidente.Cesará en el
     cargo el diputado o senador que durante su ejercicio celebrare o
@@ -1425,7 +1425,7 @@
     cargos cuando les afecte una enfermedad grave que les impida
     desempeñarlos y así lo califique el Tribunal Constitucional.
 
--   **[Artículo 61]()** Losdiputados y senadores sólo son inviolables
+-   #### **[Artículo 61]()** Losdiputados y senadores sólo son inviolables
     por las opiniones que manifiesten y los votos que emitan en el
     desempeño de sus cargos, en sesiones de sala o de comisión.Ningún
     diputado o senador, desde el día de su elección o desde su
@@ -1443,14 +1443,14 @@
     haber lugar a formación de causa, queda el diputado o senador
     imputado suspendido de su cargo y sujeto al juez competente.
 
--   **[Artículo 62]()** Los diputados y senadores percibirán como única
+-   #### **[Artículo 62]()** Los diputados y senadores percibirán como única
     renta una dieta equivalente a la remuneración de un Ministro de
     Estado incluidas todas las asignaciones que a éstos
     correspondan.
 
     ### Materias de Ley    
 
--   **[Artículo 63]()** Sólo son materias de ley:24.10.19801) Las que en
+-   #### **[Artículo 63]()** Sólo son materias de ley:24.10.19801) Las que en
     virtud de la Constitución deben ser objeto de leyes
     orgánicas constitucionales;2) Las que la Constitución exija que sean
     reguladas por una ley;3) Las que son objeto de codificación, sea
@@ -1504,7 +1504,7 @@
     20) Toda otra norma de carácter general y obligatoria que
     estatuya las bases esenciales de un ordenamiento jurídico.
 
--   **[Artículo 64]()** El Presidente de la República podrá solicitar
+-   #### **[Artículo 64]()** El Presidente de la República podrá solicitar
     autorización al Congreso Nacional para dictar disposiciones con
     fuerza de ley durante un plazo no superior a un año sobre materias
     que correspondan al dominio de la ley.Esta autorización no podrá
@@ -1533,7 +1533,7 @@
 
     ### Formación de la ley
 
--   **[Artículo 65]()** Las leyes pueden tener origen en la Cámara de
+-   #### **[Artículo 65]()** Las leyes pueden tener origen en la Cámara de
     Diputados o en el Senado, por mensaje que dirija el Presidente de la
     República o por moción de cualquiera de sus miembros. Las mociones
     no pueden ser firmadas por más de diez diputados ni por más de cinco
@@ -1579,7 +1579,7 @@
     beneficios, gastos y demás iniciativas sobre la materia que proponga
     el Presidentede la República.
 
--   **[Artículo 66]()** Las normas legales que interpreten preceptos
+-   #### **[Artículo 66]()** Las normas legales que interpreten preceptos
     constitucionales necesitarán, para su aprobación, modificación o
     derogación, de las tres quintas partes de los diputados y senadores
     en ejercicio.Las normas legales a las cuales la Constitución
@@ -1592,7 +1592,7 @@
     cada Cámara, o las mayorías que sean aplicables conforme a los
     artículos 68 y siguientes.
 
--   **[Artículo 67]()** El proyecto de Ley de Presupuestos deberá ser
+-   #### **[Artículo 67]()** El proyecto de Ley de Presupuestos deberá ser
     presentado por el Presidente de la República al Congreso Nacional, a
     lo menos con tres meses de anterioridad a la fecha en que debe
     empezar a regir; y si el Congreso no lo despachare dentro de los
@@ -1618,7 +1618,7 @@
 
 
 
--   **[Artículo 68]()** El proyecto que fuere desechado en general en la
+-   #### **[Artículo 68]()** El proyecto que fuere desechado en general en la
     Cámara de su origen no podrá renovarse sino después de un año. Sin
     embargo, el Presidente de la República, en caso deun proyecto de su
     iniciativa, podrá solicitar que el mensaje pase a la otra Cámara y,
@@ -1629,7 +1629,7 @@
 
 
 
--   **[Artículo 69]()** Todo proyecto puede ser objeto de adiciones o
+-   #### **[Artículo 69]()** Todo proyecto puede ser objeto de adiciones o
     correcciones en los trámites que corresponda, tanto en la Cámara de
     Diputados como en el Senado; pero en ningún caso se admitirán las
     que no tengan relación directa con las ideas matrices o
@@ -1637,7 +1637,7 @@
     origen, pasará inmediatamente a la otra para su discusión.
 
 
--   **[Artículo 70]()** El proyecto que fuere desechado en su totalidad
+-   #### **[Artículo 70]()** El proyecto que fuere desechado en su totalidad
     por la Cámara revisora será considerado por una comisión mixta de
     igual número de diputados y senadores, la que propondrá la forma y
     modo de resolver las dificultades. El proyecto de la comisión mixta
@@ -1654,7 +1654,7 @@
     miembros presentes.
 
 
--   **[Artículo 71]()** El proyecto que fuere adicionado o enmendado por
+-   #### **[Artículo 71]()** El proyecto que fuere adicionado o enmendado por
     la Cámara revisora volverá a la de su origen, y en ésta se
     entenderán aprobadas las adiciones y enmiendascon el voto de la
     mayoría de los miembros presentes.Si las adiciones o enmiendas
@@ -1673,13 +1673,13 @@
     los miembros presentes de esta última.
 
 
--   **[Artículo 72]()** Aprobado un proyecto por ambas Cámaras será
+-   #### **[Artículo 72]()** Aprobado un proyecto por ambas Cámaras será
     remitido al Presidente de la República, quien, si también lo
     aprueba, dispondrá su promulgación como ley.
 
 
 
--   **[Artículo 73]()** Si el Presidente de la República desaprueba el
+-   #### **[Artículo 73]()** Si el Presidente de la República desaprueba el
     proyecto, lo devolverá a la Cámara de su origen con las
     observaciones convenientes, dentro del término de treinta días.En
     ningún caso se admitirán las observaciones que no tengan relación
@@ -1693,7 +1693,7 @@
 
 
 
--   **[Artículo 74]()** El Presidente de la República podrá hacer
+-   #### **[Artículo 74]()** El Presidente de la República podrá hacer
     presente la urgencia en el despacho de un proyecto, en uno o en
     todos sus trámites, y en tal caso, la Cámara respectiva deberá
     pronunciarse dentro del plazo máximo de treinta días.La calificación
@@ -1704,7 +1704,7 @@
 
 
 
--   **[Artículo 75]()** Si el Presidente de la República no devolviere
+-   #### **[Artículo 75]()** Si el Presidente de la República no devolviere
     el proyecto dentro de treinta días, contados desde la fecha de su
     remisión, se entenderá que lo aprueba y se promulgará como ley.La
     promulgación deberá hacerse siempre dentro del plazo de diez días,
@@ -1714,7 +1714,7 @@
 
 ## Capítulo VI: PODER JUDICIAL
 
--   **[Artículo 76]()** La facultad de conocer de las causas civiles y
+-   #### **[Artículo 76]()** La facultad de conocer de las causas civiles y
     criminales, de resolverlas y de hacer ejecutar lo juzgado, pertenece
     exclusivamente a los tribunales establecidos por la
     ley. Ni el Presidente de la República ni el Congreso pueden, en
@@ -1734,7 +1734,7 @@
     oportunidad, ni la justicia o legalidad de la resolución que se
     trata de ejecutar.
 
--   **[Artículo 77]()** Una ley orgánica constitucional determinará la
+-   #### **[Artículo 77]()** Una ley orgánica constitucional determinará la
     organización y atribuciones de los tribunales que fueren necesarios
     para la pronta y cumplida administración de justicia en todo el
     territorio de la República. La misma ley señalará las calidades que
@@ -1761,7 +1761,7 @@
     superior a cuatros años.
 
 
--   **[Artículo 78]()** En cuanto al nombramiento de los jueces, la ley
+-   #### **[Artículo 78]()** En cuanto al nombramiento de los jueces, la ley
     se ajustará a los siguientes preceptos generales.La Corte Suprema se
     compondrá de veintiún ministros.Los ministros y los fiscales
     judiciales de la Corte Suprema serán nombrados por el Presidente de
@@ -1813,7 +1813,7 @@
     que haya vencido el plazo de la suplencia, se procederá a proveer
     las vacantes en la forma ordinaria señalada precedentemente.
 
--   **[Artículo 79]()** Los jueces son personalmente responsables por
+-   #### **[Artículo 79]()** Los jueces son personalmente responsables por
     los delitos de cohecho, falta de observancia en materia sustancial
     de las leyes que reglan el procedimiento, denegación y torcida
     administración de justicia y, en general, de toda prevaricación en
@@ -1821,7 +1821,7 @@
     miembros de la Corte Suprema, la ley determinará los casos y el modo
     de hacer efectiva estaresponsabilidad.
 
--   **[Artículo 80]()** Los jueces permanecerán en sus cargos durante su
+-   #### **[Artículo 80]()** Los jueces permanecerán en sus cargos durante su
     buen comportamiento; pero los inferiores desempeñarán su respectiva
     judicatura por el tiempo que determinen las leyes.No obstante lo
     anterior, los jueces cesarán en sus funciones al cumplir 75 años de
@@ -1841,7 +1841,7 @@
     fundadamente, el traslado de los jueces y demás funcionarios y
     empleados del Poder Judicial a otro cargo de igual categoría.
 
--   **[Artículo 81]()** Los magistrados de los tribunales superiores de
+-   #### **[Artículo 81]()** Los magistrados de los tribunales superiores de
     justicia, los fiscales judiciales y los jueces letrados que integran
     el Poder Judicial, no podrán ser aprehendidos sin orden del tribunal
     competente,salvo el caso de crimen o simple delito flagrante y sólo
@@ -1849,7 +1849,7 @@
     conocer del asunto en conformidad a la ley.
 
 
--   **[Artículo 82]()** La Corte Suprema tiene la superintendencia
+-   #### **[Artículo 82]()** La Corte Suprema tiene la superintendencia
     directiva, correccional y económica de todos los tribunales de
     la Nación. Se exceptúan de esta norma
     el Tribunal Constitucional, el Tribunal Calificador de
@@ -1860,7 +1860,7 @@
 
     ## Capítulo VII: MINISTERIO PÚBLICO
 
--   **[Artículo 83]()** Un organismo autónomo, jerarquizado, con el
+-   #### **[Artículo 83]()** Un organismo autónomo, jerarquizado, con el
     nombre de Ministerio Público, dirigirá en forma exclusiva la
     investigación de los hechos constitutivos de delito, los que
     determinen la participación punible y los que acrediten la inocencia
@@ -1888,7 +1888,7 @@
     leyes respectivas, a los órganos y a las personas que ese Código y
     esas leyes determinen.
 
--   **[Artículo 84]()** Una ley orgánica constitucional determinará la
+-   #### **[Artículo 84]()** Una ley orgánica constitucional determinará la
     organización y atribuciones del Ministerio Público, señalará las
     calidades y requisitos que deberán tener y cumplir los fiscales para
     su nombramiento y las causales de remoción de los fiscales adjuntos,
@@ -1901,7 +1901,7 @@
     dirección de la investigación y en el ejercicio de la acción penal
     pública, en los casos que tengan a su cargo.
 
--   **[Artículo 85]()** El Fiscal Nacional será designado por el
+-   #### **[Artículo 85]()** El Fiscal Nacional será designado por el
     Presidente de la República, a propuesta en quina de la Corte Suprema
     y con acuerdo del Senado adoptado por los dos tercios de sus
     miembros en ejercicio, en sesión especialmente convocada al efecto.
@@ -1916,7 +1916,7 @@
     el período siguiente.Será aplicable al Fiscal Nacional lo dispuesto
     en el inciso segundo del artículo 80 en lo relativo al tope de edad.
 
--   **[Artículo 86]()** Existirá un Fiscal Regional en cada una de las
+-   #### **[Artículo 86]()** Existirá un Fiscal Regional en cada una de las
     regiones en que se divida administrativamente el país, a menos que
     la población o la extensión geográfica de la región hagan necesario
     nombrar más de uno.Los fiscales regionalesserán nombrados por el
@@ -1933,7 +1933,7 @@
     por el período siguiente, lo que no obsta a que puedan ser
     nombradosen otro cargo del Ministerio Público.
 
--   **[Artículo 87]()** La Corte Suprema y las Cortes de Apelaciones, en
+-   #### **[Artículo 87]()** La Corte Suprema y las Cortes de Apelaciones, en
     su caso, llamarán a concurso público de antecedentes para la
     integración de las quinas y ternas, las que serán acordadas por la
     mayoría absoluta de sus miembros en ejercicio, en pleno
@@ -1945,7 +1945,7 @@
     cinco o las tres primeras mayorías, según corresponda. De producirse
     un empate, éste se resolverá mediante sorteo.
 
--   **[Artículo 88]()** Existiránfiscales adjuntos que serán designados
+-   #### **[Artículo 88]()** Existiránfiscales adjuntos que serán designados
     por el Fiscal Nacional, a propuesta en terna del fiscal regional
     respectivo, la que deberá formarse previo concurso público, en
     conformidad a la ley orgánica constitucional. Deberán tener el
@@ -1953,7 +1953,7 @@
     ciudadano con derechoa sufragio.
 
 
--   **[Artículo 89]()** El Fiscal Nacional y los fiscales regionales
+-   #### **[Artículo 89]()** El Fiscal Nacional y los fiscales regionales
     sólo podrán ser removidos por la Corte Suprema, a requerimiento del
     Presidente de la República, de la Cámara de Diputados, o de diez de
     sus miembros, por incapacidad, mal comportamiento o negligencia
@@ -1964,18 +1964,18 @@
     podrá ser solicitada por el Fiscal Nacional.
 
 
--   **[Artículo 90]()** Se aplicará al Fiscal Nacional, a los fiscales
+-   #### **[Artículo 90]()** Se aplicará al Fiscal Nacional, a los fiscales
     regionales y a los fiscales adjuntos lo establecido en el
     artículo 81.
 
 
--   **[Artículo 91]()** El Fiscal Nacional tendrá la superintendencia
+-   #### **[Artículo 91]()** El Fiscal Nacional tendrá la superintendencia
     directiva, correccional y económica del Ministerio Público,en
     conformidad a la ley orgánica constitucional respectiva.
 
 ## Capítulo VIII: TRIBUNAL CONSTITUCIONAL
 
--   **[Artículo 92]()** Habrá un Tribunal Constitucional integrado por
+-   #### **[Artículo 92]()** Habrá un Tribunal Constitucional integrado por
     diez miembros, designados de la siguiente forma:a) Tres designados
     por el Presidente de la República.b) Cuatro elegidos por el
     Congreso Nacional. Dos serán nombrados directamente por el Senado y
@@ -2016,7 +2016,7 @@
     procedimientos y fijará la planta, régimen de remuneraciones y
     estatuto de su personal.
 
--   **[Artículo 93]()** Son atribuciones del Tribunal Constitucional:1o
+-   #### **[Artículo 93]()** Son atribuciones del Tribunal Constitucional:1o
     Ejercer el control de constitucionalidad de las leyes que
     interpreten algún precepto de la Constitución, de las leyes
     orgánicas constitucionales y de las normas de un tratado que versen
@@ -2167,7 +2167,7 @@
     su admisibilidad.
 
 
--   **[Artículo 94]()** Contra las resoluciones del Tribunal
+-   #### **[Artículo 94]()** Contra las resoluciones del Tribunal
     Constitucional no procederá recurso alguno, sin perjuicio de que
     puede, el mismo Tribunal, conforme a la ley, rectificar los errores
     de hecho en que hubiere incurrido.Las disposiciones que el Tribunal
@@ -2187,7 +2187,7 @@
 
 ## Capítulo IX: JUSTICIA ELECTORAL
 
--   **[Artículo 95]()** Un tribunal especial, que se denominará Tribunal
+-   #### **[Artículo 95]()** Un tribunal especial, que se denominará Tribunal
     Calificador de Elecciones, conocerá del escrutinio general y de la
     calificación de las elecciones de Presidente de la República, de
     diputados y senadores; resolverá las reclamaciones a que dieren
@@ -2212,7 +2212,7 @@
     constitucional regulará la organización y funcionamiento del
     Tribunal Calificador.
 
--   **[Artículo 96]()** Habrá tribunales electorales regionales
+-   #### **[Artículo 96]()** Habrá tribunales electorales regionales
     encargados de conocer el escrutinio general y la calificación de las
     elecciones que la ley les encomiende, así como de resolver las
     reclamaciones a que dieren lugar y de proclamar a los
@@ -2233,14 +2233,14 @@
     ley determinará las demás atribuciones de estos tribunales y
     regulará su organización y funcionamiento.
 
--   **[Artículo 97]()** Anualmente, se destinarán en la Ley de
+-   #### **[Artículo 97]()** Anualmente, se destinarán en la Ley de
     Presupuestos de la Nación los fondos necesarios para la organización
     y funcionamiento de estos tribunales, cuyas plantas, remuneracionesy
     estatuto del personal serán establecidos por ley.
 
     ## Capítulo X: CONTRALORÍA GENERAL DE LA REPÚBLICA
 
--   **[Artículo 98]()** Un organismo autónomo con el nombre de
+-   #### **[Artículo 98]()** Un organismo autónomo con el nombre de
     Contraloría General de la República ejercerá el control de la
     legalidadde los actos de la Administración, fiscalizará el ingreso y
     la inversión de los fondos del Fisco, de las municipalidades y de
@@ -2258,7 +2258,7 @@
     ocho años yno podrá ser designado para el período siguiente. Con
     todo, al cumplir 75 años de edad cesará en el cargo.
 
--   **[Artículo 99]()** En el ejercicio de la función de control de
+-   #### **[Artículo 99]()** En el ejercicio de la función de control de
     legalidad, el Contralor General tomará razón de los decretos y
     resoluciones que, en conformidad a la ley, deben tramitarse por la
     Contraloría o representará la ilegalidad de que puedan adolecer;
@@ -2284,7 +2284,7 @@
     República serán materia de una ley orgánica constitucional.
 
 
--   **[Artículo 100]()** Las Tesorerías del Estado no podrán efectuar
+-   #### **[Artículo 100]()** Las Tesorerías del Estado no podrán efectuar
     ningún pago sino en virtud de un decreto o resolución expedido por
     autoridad competente, en que se exprese la ley o la parte del
     presupuesto que autorice aquel gasto. Los pagos se efectuarán
@@ -2293,7 +2293,7 @@
 
 ## Capítulo XI: FUERZAS ARMADAS, DE ORDEN Y SEGURIDAD PÚBLICA
 
--   **[Artículo 101]()** Las Fuerzas Armadas dependientes del Ministerio
+-   #### **[Artículo 101]()** Las Fuerzas Armadas dependientes del Ministerio
     encargado de la Defensa Nacional están constituidas única y
     exclusivamente por el Ejército, la Armada y la Fuerza Aérea. Existen
     para la defensa de la patria y son esenciales para la seguridad
@@ -2313,7 +2313,7 @@
 
 
 
--   **[Artículo 104]()** Los Comandantes en Jefe del Ejército, de la
+-   #### **[Artículo 104]()** Los Comandantes en Jefe del Ejército, de la
     Armada y de la Fuerza Aérea, y el General Director de Carabineros
     serán designados por el Presidente de la República de entre los
     cinco oficiales generales de mayor antigüedad, que reúnan las
@@ -2328,7 +2328,7 @@
 
 
 
--   **[Artículo 105]()** Los nombramientos, ascensos y retiros de los
+-   #### **[Artículo 105]()** Los nombramientos, ascensos y retiros de los
     oficiales de las Fuerzas Armadas y Carabineros, se efectuarán por
     decreto supremo, en conformidad a la ley orgánica constitucional
     correspondiente, la que determinará las normas básicas respectivas,
@@ -2340,7 +2340,7 @@
 
 ## Capítulo XII: CONSEJO DE SEGURIDAD NACIONAL
 
--   **[Artículo 106]()** Habrá un Consejo de Seguridad Nacional
+-   #### **[Artículo 106]()** Habrá un Consejo de Seguridad Nacional
     encargado de asesorar al Presidente de la República en las materias
     vinculadas a la seguridad nacional y de ejercer las demás funciones
     que esta Constitución le encomienda. Será presidido por el Jefe del
@@ -2353,7 +2353,7 @@
     defensa nacional, de la seguridad pública, de las relaciones
     exteriores y de la economía y finanzasdel país.
 
--   **[Artículo 107]()** El Consejo de Seguridad Nacional se reunirá
+-   #### **[Artículo 107]()** El Consejo de Seguridad Nacional se reunirá
     cuando sea convocado por el Presidente de la República y requerirá
     como quórum para sesionar el de la mayoría absoluta de sus
     integrantes.El Consejo no adoptará acuerdos sino para dictar el
@@ -2369,12 +2369,12 @@
 
 ## Capítulo XIII: BANCO CENTRAL
 
--   **[Artículo 108]()** Existirá un organismo autónomo, con patrimonio
+-   #### **[Artículo 108]()** Existirá un organismo autónomo, con patrimonio
     propio, de carácter técnico, denominado Banco Central, cuya
     composición, organización, funcionesy atribuciones determinará una
     ley orgánica constitucional.
 
--   **[Artículo 109]()** El Banco Central sólo podráefectuar operaciones
+-   #### **[Artículo 109]()** El Banco Central sólo podráefectuar operaciones
     con instituciones financieras, sean públicas o privadas. De manera
     alguna podrá otorgar a ellas su garantía, ni adquirir documentos
     emitidos por el Estado, sus organismos o empresas.Ningún gasto
@@ -2390,14 +2390,14 @@
 
 ## Capítulo XIV: GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO
 
--   **[Artículo 110]()** Para el gobierno y administración interior del
+-   #### **[Artículo 110]()** Para el gobierno y administración interior del
     Estado, el territorio de la República se divide en regiones y éstas
     en provincias. Para los efectos de la administración local, las
     provincias se dividirán en comunas.
 
 ### Gobierno y Administración Regional
 
--   **[Artículo 111]()** El gobierno de cada región reside en un
+-   #### **[Artículo 111]()** El gobierno de cada región reside en un
     intendente que será de la exclusiva confianza del Presidente de
     la República. El intendente ejercerá sus funciones con arreglo a las
     leyes y a las órdenes e instrucciones del Presidente, de quien es su
@@ -2409,7 +2409,7 @@
     ejercicio de sus funciones, el gobierno regional gozará de
     personalidad jurídica de derecho público y tendrá patrimonio propio.
 
--   **[Artículo 112]()** Al intendente le corresponderá la coordinación,
+-   #### **[Artículo 112]()** Al intendente le corresponderá la coordinación,
     supervigilancia o fiscalización de los servicios públicoscreados por
     ley para el cumplimiento de las funciones administrativas que operen
     en la región.La ley determinará la forma en que el intendente
@@ -2417,7 +2417,7 @@
     correspondan y los organismos que colaborarán en el cumplimiento de
     sus funciones.
 
--   **[Artículo 113]()** El consejo regional será un órgano de carácter
+-   #### **[Artículo 113]()** El consejo regional será un órgano de carácter
     normativo, resolutivo y fiscalizador, dentrodel ámbito propio de
     competencia del gobierno regional, encargado de hacer efectiva la
     participación de la ciudadanía regional y ejercer las atribuciones
@@ -2454,7 +2454,7 @@
     tomar parte en sus debates, sin derecho a voto.
 
 
--   **[Artículo 114]()** La ley orgánica constitucional respectiva
+-   #### **[Artículo 114]()** La ley orgánica constitucional respectiva
     determinará la forma y el modo en que el
     Presidente de la República podrá transferir a uno o más
     gobiernos regionales, en carácter temporal o definitivo, una o más
@@ -2463,7 +2463,7 @@
     ordenamiento territorial,fomento de las actividades productivas y
     desarrollo social y cultural.
 
--   **[Artículo 115]()** Para el gobierno y administración interior del
+-   #### **[Artículo 115]()** Para el gobierno y administración interior del
     Estado a que se refiere el presente capítulo se observará como
     principio básicola búsqueda de un desarrollo territorial armónico
     y equitativo. Las leyes que se dicten al efecto deberán velar por el
@@ -2501,7 +2501,7 @@
 ### Gobierno y Administración Provincial
 
 
--   **[Artículo 116]()** En cada provincia existirá una gobernación que
+-   #### **[Artículo 116]()** En cada provincia existirá una gobernación que
     será un órgano territorialmente desconcentrado del intendente.
     Estará a cargo de un gobernador, quien será nombrado y removido
     libremente por el Presidente de la República.Corresponde al
@@ -2512,14 +2512,14 @@
     ELIMINADO
 
 
--   **[Artículo 117]()** Los gobernadores, en los casos y forma que
+-   #### **[Artículo 117]()** Los gobernadores, en los casos y forma que
     determine la ley, podrán designar delegados para el ejercicio de sus
     facultades en una omás localidades.
 
 ### Administración Comunal
 
 
--   **[Artículo 118]()** La administración local de cada comuna o
+-   #### **[Artículo 118]()** La administración local de cada comuna o
     agrupación de comunas que determine la ley reside en una
     municipalidad, la que estará constituida por el alcalde, que es su
     máxima autoridad, y por el concejo.La ley orgánica constitucional
@@ -2559,7 +2559,7 @@
     podrán transferir competencias a las municipalidades, como asimismo
     el carácter provisorio o definitivo de la transferencia.
 
--   **[Artículo 119]()** En cada municipalidad habrá un concejo
+-   #### **[Artículo 119]()** En cada municipalidad habrá un concejo
     integrado por concejales elegidos por sufragio universal en
     conformidad a la ley orgánica constitucional de municipalidades.
     Durarán cuatro años en sus cargos y podrán ser reelegidos. La misma
@@ -2576,7 +2576,7 @@
     aprobación del plan comunal de desarrollo, del presupuesto municipal
     y de los proyectos de inversión respectivos.
 
--   **[Artículo 120]()** La ley orgánica constitucional respectiva
+-   #### **[Artículo 120]()** La ley orgánica constitucional respectiva
     regulará la administración transitoria de las comunas que secreen,
     el procedimiento de instalación de las nuevas municipalidades, de
     traspaso del personal municipal y de los servicios y los resguardos
@@ -2586,7 +2586,7 @@
     establecerá los procedimientos que deberán observarse en caso de
     supresión o fusión de una o más comunas.
 
--   **[Artículo 121]()** Las municipalidades, para el cumplimiento de
+-   #### **[Artículo 121]()** Las municipalidades, para el cumplimiento de
     sus funciones, podrán crear o suprimir empleos y fijar
     remuneraciones, como también establecer los órganos o unidades que
     la ley orgánica constitucional respectiva permita.Estas facultades
@@ -2594,7 +2594,7 @@
     exclusiva del Presidente de la República, determine la ley orgánica
     constitucional de municipalidades.
 
--   **[Artículo 122]()** Las municipalidades gozarán de autonomía para
+-   #### **[Artículo 122]()** Las municipalidades gozarán de autonomía para
     la administración de sus finanzas. La
     Ley de Presupuestos de la Nación podrá asignarles recursos para
     atender sus gastos, sin perjuicio de los ingresos que directamente
@@ -2607,7 +2607,7 @@
 
 ### Disposiciones Generales
 
--   **[Artículo 123]()** La ley establecerá fórmulas de coordinación
+-   #### **[Artículo 123]()** La ley establecerá fórmulas de coordinación
     para la administración de todos o algunos de los municipios, con
     respecto a los problemas que les sean comunes, así como entre los
     municipios y los demás servicios públicos.Sin perjuicio de lo
@@ -2617,7 +2617,7 @@
     dichacalidad a determinados territorios
 
 
--   **[Artículo 124]()** Para ser designado intendente o gobernador y
+-   #### **[Artículo 124]()** Para ser designado intendente o gobernador y
     para ser elegido consejero regional, alcalde o concejal, se
     requerirá ser ciudadano con derecho a sufragio, tener los demás
     requisitos de idoneidad que la ley señale y residir en la región a
@@ -2639,11 +2639,11 @@
     queda el intendente, gobernador o presidente del consejo regional
     imputado suspendido de su cargo y sujeto al juez competente.
 
--   **[Artículo 125]()** Las leyes orgánicas constitucionales
+-   #### **[Artículo 125]()** Las leyes orgánicas constitucionales
     respectivas establecerán las causales de cesación en los cargos
     dealcalde, consejero regional y concejal.
 
--   **[Artículo 126]()** La ley determinará la forma de resolver las
+-   #### **[Artículo 126]()** La ley determinará la forma de resolver las
     cuestiones de competencia que pudieren suscitarse entre las
     autoridades nacionales, regionales, provinciales y
     comunales.Asimismo, establecerá el modo de dirimir las discrepancias
@@ -2652,7 +2652,7 @@
 
 ### Disposiciones Especiales
 
--   **[Artículo 126 bis]()** Son territorios especiales los correspondientes
+-   #### **[Artículo 126 bis]()** Son territorios especiales los correspondientes
     a Isla de Pascua y al Archipiélago Juan Fernández. El Gobierno y
     Administración de estos territorios se regirá por los estatutos
     especiales que establezcan las leyes orgánicas
@@ -2660,7 +2660,7 @@
 
 ## Capítulo XV: REFORMA DE LA CONSTITUCIÓN
 
--   **[Artículo 127]()** Los proyectos de reforma de la Constitución
+-   #### **[Artículo 127]()** Los proyectos de reforma de la Constitución
     podrán ser iniciados por mensaje del Presidente de la República o
     por moción de cualquiera de los miembros del Congreso Nacional, con
     las limitaciones señaladasen el inciso primero del artículo 65.El
@@ -2674,7 +2674,7 @@
     debiendo respetarse siempre los quórums señalados en el
     inciso anterior.
 
--   **[Artículo 128]()** El proyecto que aprueben ambas Cámaras pasará
+-   #### **[Artículo 128]()** El proyecto que aprueben ambas Cámaras pasará
     al Presidente de la República.Si el Presidente de la República
     rechazare totalmente un proyecto de reforma aprobado por ambas
     Cámaras y éstas insistieren en su totalidad por las dos terceras
@@ -2698,7 +2698,7 @@
     regulará en lo demás lo concerniente a los vetos de los proyectos de
     reforma y a su tramitación en el Congreso.
 
--   **[Artículo 129]()** La convocatoria a plebiscito deberá efectuarse
+-   #### **[Artículo 129]()** La convocatoria a plebiscito deberá efectuarse
     dentro de los treinta días siguientes a aquel en que ambas Cámaras
     insistan en el proyecto aprobado por ellas, y se ordenará mediante
     decreto supremo que fijará la fecha de la votación plebiscitaria, la
