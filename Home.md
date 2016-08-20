@@ -4,7 +4,7 @@
 
 Esta wiki sirve como soporte a [Constitubot](https://twitter.com/constitubot), la cuenta de Twitter que se ha creado para que cada cierto tiempo publique un nuevo artículo de la constitución.
 
-El objetivo de este proyecto personal (sí, nadie lo financia y no pertenence a ningún partido ni movimiento político), es dar a conocer la actual carta, para tener un conocimiento mayor a la hora de modificarla. 
+El objetivo de este proyecto personal (sí, nadie lo financia y no pertenence a ningún partido ni movimiento político), es dar a conocer la actual carta magna, para tener un conocimiento mayor a la hora de modificarla. 
 
 Creo que Chile necesita un nueva constitución hecha en democracia.
 
