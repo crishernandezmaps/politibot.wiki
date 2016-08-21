@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo VII: MINISTERIO PÚBLICO
-
 #### **[Artículo 83]()** Un organismo autónomo, jerarquizado, con el
     nombre de Ministerio Público, dirigirá en forma exclusiva la
     investigación de los hechos constitutivos de delito, los que

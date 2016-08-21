@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo XIV: GOBIERNO Y ADMINISTRACIÓN INTERIOR DEL ESTADO
-
 #### **[Artículo 110]()** Para el gobierno y administración interior del
     Estado, el territorio de la República se divide en regiones y éstas
     en provincias. Para los efectos de la administración local, las

@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo II: NACIONALIDAD Y CIUDADANÍA
-
 #### **[Artículo 10]()**
   Son chilenos: 1o.Los nacidos en el territorio
     de Chile, con excepción de los hijos de extranjeros que se

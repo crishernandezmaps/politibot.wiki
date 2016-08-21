@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo IX: JUSTICIA ELECTORAL
-
 #### **[Artículo 95]()** Un tribunal especial, que se denominará Tribunal
     Calificador de Elecciones, conocerá del escrutinio general y de la
     calificación de las elecciones de Presidente de la República, de

@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo IV: GOBIERNO
-
 ### Presidente de la República
 
 #### **[Artículo 24]()** El gobierno y la administración del Estado

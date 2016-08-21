@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo XII: CONSEJO DE SEGURIDAD NACIONAL
-
 #### **[Artículo 106]()** Habrá un Consejo de Seguridad Nacional
     encargado de asesorar al Presidente de la República en las materias
     vinculadas a la seguridad nacional y de ejercer las demás funciones

@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo VIII: TRIBUNAL CONSTITUCIONAL
-
 #### **[Artículo 92]()** Habrá un Tribunal Constitucional integrado por
     diez miembros, designados de la siguiente forma:a) Tres designados
     por el Presidente de la República.b) Cuatro elegidos por el

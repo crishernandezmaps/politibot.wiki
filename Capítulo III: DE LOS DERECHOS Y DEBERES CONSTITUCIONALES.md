@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo III: DE LOS DERECHOS Y DEBERES CONSTITUCIONALES
-
 #### **[Artículo 19]()**
   La Constitución asegura a todas las personas:
 

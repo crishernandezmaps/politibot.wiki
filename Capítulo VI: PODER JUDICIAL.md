@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo VI: PODER JUDICIAL
-
 #### **[Artículo 76]()** La facultad de conocer de las causas civiles y
     criminales, de resolverlas y de hacer ejecutar lo juzgado, pertenece
     exclusivamente a los tribunales establecidos por la

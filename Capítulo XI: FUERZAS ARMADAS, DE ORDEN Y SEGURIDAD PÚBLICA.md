@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo XI: FUERZAS ARMADAS, DE ORDEN Y SEGURIDAD PÚBLICA
-
 #### **[Artículo 101]()** Las Fuerzas Armadas dependientes del Ministerio
     encargado de la Defensa Nacional están constituidas única y
     exclusivamente por el Ejército, la Armada y la Fuerza Aérea. Existen

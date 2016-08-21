@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo X: CONTRALORÍA GENERAL DE LA REPÚBLICA
-
 #### **[Artículo 98]()** Un organismo autónomo con el nombre de
     Contraloría General de la República ejercerá el control de la
     legalidadde los actos de la Administración, fiscalizará el ingreso y

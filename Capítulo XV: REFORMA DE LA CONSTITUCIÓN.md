@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo XV: REFORMA DE LA CONSTITUCIÓN
-
 #### **[Artículo 127]()** Los proyectos de reforma de la Constitución
     podrán ser iniciados por mensaje del Presidente de la República o
     por moción de cualquiera de los miembros del Congreso Nacional, con

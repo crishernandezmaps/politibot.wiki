@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo I: BASES DE LA INSTITUCIONALIDAD
-
 #### **[Artículo 1°]()**
 Las personas nacen libres e iguales en dignidad
     y derechos.La familia es el núcleo fundamental de la sociedad. El

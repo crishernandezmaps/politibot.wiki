@@ -1,7 +1,5 @@
 # Constitución Política de Chile
 
-## Capítulo XIII: BANCO CENTRAL
-
 #### **[Artículo 108]()** Existirá un organismo autónomo, con patrimonio
     propio, de carácter técnico, denominado Banco Central, cuya
     composición, organización, funcionesy atribuciones determinará una
