@@ -3,8 +3,6 @@ Mientras se dictan las disposiciones que den cumplimiento a lo prescrito
 en el inciso tercero del número 1º del artículo 19 de esta Constitución,
 continuarán rigiendo los preceptos legales actualmente en vigor.
 
-
-
 ##### Disposiciones Transitorias: : Segunda
 Mientras se dicta el nuevo Código de Minería, que deberá regular, entre
 otras materias, la forma, condiciones y efectos de las concesiones
@@ -157,6 +155,7 @@ designados con anterioridad al 11 de diciembre de 2005 y entrarán en
 funciones el 1 de enero de 2006.
 
 ##### Disposiciones Transitorias: : Decimoquinta
+
 Los tratados internacionales aprobados por el Congreso Nacional con
 anterioridad a la entrada en vigor de la presente reforma
 constitucional, que versen sobre materias que conforme a la Constitución
